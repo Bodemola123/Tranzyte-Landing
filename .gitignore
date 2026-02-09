@@ -7,7 +7,6 @@ build/
 public/build/
 
 # Environment files
-.env
 .env.*.local
 
 # Vite / cache
@@ -26,7 +25,6 @@ coverage/
 
 # Editor and OS files
 .DS_Store
-.vscode/
 .idea/
 
 # Package manager
@@ -35,3 +33,7 @@ coverage/
 # Misc
 *.tgz
 *.gz
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
